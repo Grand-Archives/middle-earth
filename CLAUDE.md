@@ -1,7 +1,5 @@
 # CLAUDE.md
 
-**Always respond to the user in Brazilian Portuguese (pt-BR)**, regardless of the language of the conversation, an issue/PR or any file.
-
 Shared GrandArchives rules (layout, i18n core, how a page works, adding a language) live in the org-level `../CLAUDE.md` and the `add-language` skill.
 
 ## What this repo is
@@ -20,4 +18,4 @@ Translation notes:
 
 - Mandatory in every language: the credits (sources, CC BY-SA attributions, "consulted pages") and the unofficial-fan-project / rights notice (`credits.*` and `footer.*` keys, `sources` in `data.js`).
 - No visible text in the page skeleton literals either.
-- Git: branch `master`. Never add AI-attribution trailers (no `Co-Authored-By`, no `Claude-Session`, no "Generated with" lines) to commits or PRs.
+- Git: branch `master`.
